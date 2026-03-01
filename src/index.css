@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 213 80% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 30% 93%;
+    --secondary-foreground: 215 25% 15%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 195 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 213 80% 50%;
+
+    --radius: 0.75rem;
+
+    /* Limpeza com Zelo brand tokens */
+    --limpeza-green: 152 70% 40%;
+    --limpeza-dark: 215 60% 15%;
+    --limpeza-blue: 213 80% 50%;
+    --limpeza-light: 210 30% 96%;
+    --limpeza-success: 152 60% 45%;
+    --limpeza-warning: 38 92% 55%;
+    --limpeza-danger: 0 72% 55%;
+    --limpeza-purple: 262 60% 55%;
+    --limpeza-orange: 25 90% 55%;
+
+    --sidebar-background: 215 60% 15%;
+    --sidebar-foreground: 210 30% 90%;
+    --sidebar-primary: 152 70% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 50% 25%;
+    --sidebar-accent-foreground: 210 30% 95%;
+    --sidebar-border: 215 40% 25%;
+    --sidebar-ring: 152 70% 40%;
+
+    --chart-1: 152 70% 40%;
+    --chart-2: 213 80% 50%;
+    --chart-3: 38 92% 55%;
+    --chart-4: 0 72% 55%;
+    --chart-5: 262 60% 55%;
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 210 30% 92%;
+
+    --card: 220 20% 13%;
+    --card-foreground: 210 30% 92%;
+
+    --popover: 220 20% 13%;
+    --popover-foreground: 210 30% 92%;
+
+    --primary: 152 70% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 25% 20%;
+    --secondary-foreground: 210 30% 92%;
+
+    --muted: 217 25% 18%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 195 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 217 20% 22%;
+    --input: 217 20% 22%;
+    --ring: 152 70% 40%;
+
+    --sidebar-background: 220 25% 8%;
+    --sidebar-foreground: 210 30% 85%;
+    --sidebar-primary: 152 70% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 16%;
+    --sidebar-accent-foreground: 210 30% 92%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 152 70% 40%;
+
+    --chart-1: 152 70% 45%;
+    --chart-2: 213 80% 55%;
+    --chart-3: 38 92% 60%;
+    --chart-4: 0 62% 40%;
+    --chart-5: 262 60% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+}
